@@ -1,0 +1,602 @@
+[
+    {
+        "prompt": "I\u2019m looking to book a Standard room at Radisson Blu, situated at 221 N Columbus Dr, Chicago, IL 60601, in Los Angeles for 6 guests from January 13, 2021 to January 18, 2021. You can contact me at 9814692429 or user8299@gmail.com, my name is Amelia White.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "c4ab2985-71cc-4b11-a1ab-cdfb6186a495",
+                "check_in_date": "13-01-2021",
+                "check_out_date": "18-01-2021",
+                "hotel": {
+                    "id": 29,
+                    "name": "Radisson Blu",
+                    "address": "221 N Columbus Dr, Chicago, IL 60601",
+                    "roomType": "Executive Room",
+                    "price": "13722",
+                    "offer": "Breakfast Included",
+                    "discount": 37,
+                    "serviceFee": 320
+                }
+            },
+            "userDetails": {
+                "name": "Amelia White",
+                "email": "user8299@gmail.com",
+                "phone": "9814692429"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "13722",
+                "priceAfterDiscount": "13722.0"
+            }
+        }
+    },
+    {
+        "prompt": "Could you assist me in booking a Economy room at Sheraton Grand, situated at 1230 J St, Sacramento, CA 95814, in San Francisco for 5 people from January 08, 2029 to January 13, 2029? My name is Liam Martin, and you can reach me at 3933663452 or user1841@outlook.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "3ac616f6-46d6-46b7-a979-abb4b11463ec",
+                "check_in_date": "08-01-2029",
+                "check_out_date": "13-01-2029",
+                "hotel": {
+                    "id": 105,
+                    "name": "Sheraton Grand",
+                    "address": "1230 J St, Sacramento, CA 95814",
+                    "roomType": "Penthouse",
+                    "price": "18496",
+                    "offer": "Breakfast Included",
+                    "discount": 28,
+                    "serviceFee": 555
+                }
+            },
+            "userDetails": {
+                "name": "Liam Martin",
+                "email": "user1841@outlook.com",
+                "phone": "3933663452"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "18496",
+                "priceAfterDiscount": "18496.0"
+            }
+        }
+    },
+    {
+        "prompt": "I\u2019d love to book a Economy room at Hilton Garden Inn, situated at 2500 Coolidge Rd, East Lansing, MI 48823, in Santa Cruz for 9 people from January 22, 2027 to January 24, 2027. My contact information is Mason Allen, 6884718984, user6202@outlook.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "fb304045-729e-4968-9440-dc7a5a2986e6",
+                "check_in_date": "22-01-2027",
+                "check_out_date": "24-01-2027",
+                "hotel": {
+                    "id": 81,
+                    "name": "Hilton Garden Inn",
+                    "address": "2500 Coolidge Rd, East Lansing, MI 48823",
+                    "roomType": "Family Room",
+                    "price": "19388",
+                    "offer": "Breakfast Included",
+                    "discount": 25,
+                    "serviceFee": 915
+                }
+            },
+            "userDetails": {
+                "name": "Mason Allen",
+                "email": "user6202@outlook.com",
+                "phone": "6884718984"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "19388",
+                "priceAfterDiscount": "19388.0"
+            }
+        }
+    },
+    {
+        "prompt": "Please book a Luxury room at Marriott Downtown, located at 120 Broadway, New York, NY 10271, in Santa Cruz for 4 people from January 22, 2024 to January 24, 2024. My contact information is Ethan Brown, 7770593910, user6177@yahoo.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "7e07ed1d-bfe2-4e08-b6e1-cdaadee9554f",
+                "check_in_date": "22-01-2024",
+                "check_out_date": "24-01-2024",
+                "hotel": {
+                    "id": 22,
+                    "name": "Marriott Downtown",
+                    "address": "120 Broadway, New York, NY 10271",
+                    "roomType": "Presidential Suite",
+                    "price": "19375",
+                    "offer": "Breakfast Included",
+                    "discount": 21,
+                    "serviceFee": 565
+                }
+            },
+            "userDetails": {
+                "name": "Ethan Brown",
+                "email": "user6177@yahoo.com",
+                "phone": "7770593910"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "19375",
+                "priceAfterDiscount": "19375.0"
+            }
+        }
+    },
+    {
+        "prompt": "I need to finalize a booking for a Economy room at The Ritz-Carlton, located at 10 Avery St, Boston, MA 02111, in Monterey for 8 people from January 16, 2028 to January 17, 2028. My name is Michael Anderson, and you can contact me at 9552775830 or user3914@mail.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "dc4d2cc5-33ed-483e-b5e6-029be86bb007",
+                "check_in_date": "16-01-2028",
+                "check_out_date": "17-01-2028",
+                "hotel": {
+                    "id": 4,
+                    "name": "The Ritz-Carlton",
+                    "address": "10 Avery St, Boston, MA 02111",
+                    "roomType": "Single Room",
+                    "price": "12964",
+                    "offer": "Breakfast Included",
+                    "discount": 12,
+                    "serviceFee": 719
+                }
+            },
+            "userDetails": {
+                "name": "Michael Anderson",
+                "email": "user3914@mail.com",
+                "phone": "9552775830"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "12964",
+                "priceAfterDiscount": "12964.0"
+            }
+        }
+    },
+    {
+        "prompt": "Could you reserve a Economy room at Hyatt Regency, located at 123 Losoya St, San Antonio, TX 78205, in Santa Cruz, for 4 people from January 15, 2027 to January 20, 2027? My name is Ava Martin, and my phone number is 4139374081, email: user6446@outlook.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "46f04e29-92b6-44a2-a92e-a7e8ec676b7f",
+                "check_in_date": "15-01-2027",
+                "check_out_date": "20-01-2027",
+                "hotel": {
+                    "id": 63,
+                    "name": "Hyatt Regency",
+                    "address": "123 Losoya St, San Antonio, TX 78205",
+                    "roomType": "Single Room",
+                    "price": "6623",
+                    "offer": "Breakfast Included",
+                    "discount": 21,
+                    "serviceFee": 899
+                }
+            },
+            "userDetails": {
+                "name": "Ava Martin",
+                "email": "user6446@outlook.com",
+                "phone": "4139374081"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "6623",
+                "priceAfterDiscount": "6623.0"
+            }
+        }
+    },
+    {
+        "prompt": "Could you reserve a Standard room at The Peninsula, located at 700 5th Ave, Seattle, WA 98104, in San Francisco, for 10 people from January 03, 2025 to January 07, 2025? My name is Sarah Harris, and my phone number is 1168012680, email: user4599@gmail.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "73303bbc-36bd-41b0-9b8a-96de26ec3c87",
+                "check_in_date": "03-01-2025",
+                "check_out_date": "07-01-2025",
+                "hotel": {
+                    "id": 28,
+                    "name": "The Peninsula",
+                    "address": "700 5th Ave, Seattle, WA 98104",
+                    "roomType": "Twin Room",
+                    "price": "19458",
+                    "offer": "Breakfast Included",
+                    "discount": 28,
+                    "serviceFee": 434
+                }
+            },
+            "userDetails": {
+                "name": "Sarah Harris",
+                "email": "user4599@gmail.com",
+                "phone": "1168012680"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "19458",
+                "priceAfterDiscount": "19458.0"
+            }
+        }
+    },
+    {
+        "prompt": "Help me reserve a Standard room at Sheraton Grand, located at 1230 J St, Sacramento, CA 95814, in Monterey for 10 guests from January 24, 2020 to January 25, 2020. You can reach me at 2870129906 or user5346@outlook.com, my name is Ava King.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "c6236b5b-b58d-46f4-af1d-7d89e362d220",
+                "check_in_date": "24-01-2020",
+                "check_out_date": "25-01-2020",
+                "hotel": {
+                    "id": 35,
+                    "name": "Sheraton Grand",
+                    "address": "1230 J St, Sacramento, CA 95814",
+                    "roomType": "Executive Room",
+                    "price": "8683",
+                    "offer": "Breakfast Included",
+                    "discount": 37,
+                    "serviceFee": 341
+                }
+            },
+            "userDetails": {
+                "name": "Ava King",
+                "email": "user5346@outlook.com",
+                "phone": "2870129906"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "8683",
+                "priceAfterDiscount": "8683.0"
+            }
+        }
+    },
+    {
+        "prompt": "Could you reserve a Standard room at Kimpton Hotel, located at 1409 Washington Ave, St. Louis, MO 63103, in San Diego, for 6 people from January 09, 2029 to January 14, 2029? My name is Daniel King, and my phone number is 7577810273, email: user5875@yahoo.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "5f164950-3df2-418a-9872-7c74b09ba6f2",
+                "check_in_date": "09-01-2029",
+                "check_out_date": "14-01-2029",
+                "hotel": {
+                    "id": 10,
+                    "name": "Kimpton Hotel",
+                    "address": "1409 Washington Ave, St. Louis, MO 63103",
+                    "roomType": "Penthouse",
+                    "price": "6399",
+                    "offer": "Breakfast Included",
+                    "discount": 14,
+                    "serviceFee": 229
+                }
+            },
+            "userDetails": {
+                "name": "Daniel King",
+                "email": "user5875@yahoo.com",
+                "phone": "7577810273"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "6399",
+                "priceAfterDiscount": "6399.0"
+            }
+        }
+    },
+    {
+        "prompt": "I want to book a Luxury room at Holiday Inn Express, located at 3031 S Range Line Rd, Joplin, MO 64804, in Monterey for 10 people from January 25, 2023 to January 28, 2023. My name is Liam Young, and you can reach me at 2089144975 or user5269@outlook.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "6922a3ad-df0c-4551-9058-5022d17741e2",
+                "check_in_date": "25-01-2023",
+                "check_out_date": "28-01-2023",
+                "hotel": {
+                    "id": 106,
+                    "name": "Holiday Inn Express",
+                    "address": "3031 S Range Line Rd, Joplin, MO 64804",
+                    "roomType": "Studio",
+                    "price": "13714",
+                    "offer": "Breakfast Included",
+                    "discount": 25,
+                    "serviceFee": 330
+                }
+            },
+            "userDetails": {
+                "name": "Liam Young",
+                "email": "user5269@outlook.com",
+                "phone": "2089144975"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "13714",
+                "priceAfterDiscount": "13714.0"
+            }
+        }
+    },
+    {
+        "prompt": "Can you help me reserve a Economy room at Holiday Inn Express, situated at 3031 S Range Line Rd, Joplin, MO 64804, in Los Angeles for 6 guests from January 18, 2029 to January 19, 2029? My contact details are Harper Smith, 6621593731, and user6864@gmail.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "b88b079f-89ce-444d-bcd8-4ed7ae503e06",
+                "check_in_date": "18-01-2029",
+                "check_out_date": "19-01-2029",
+                "hotel": {
+                    "id": 146,
+                    "name": "Holiday Inn Express",
+                    "address": "3031 S Range Line Rd, Joplin, MO 64804",
+                    "roomType": "Executive Room",
+                    "price": "16061",
+                    "offer": "Breakfast Included",
+                    "discount": 15,
+                    "serviceFee": 424
+                }
+            },
+            "userDetails": {
+                "name": "Harper Smith",
+                "email": "user6864@gmail.com",
+                "phone": "6621593731"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "16061",
+                "priceAfterDiscount": "16061.0"
+            }
+        }
+    },
+    {
+        "prompt": "Can you help me book a Luxury room at Four Seasons Hotel, located at 57 E 57th St, New York, NY 10022, in Los Angeles for 4 guests from January 28, 2028 to January 30, 2028? My name is Isabella Martin, you can contact me at 8172275378 or user2658@outlook.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "9115f865-6e38-48dd-b6fc-7ec64b441051",
+                "check_in_date": "28-01-2028",
+                "check_out_date": "30-01-2028",
+                "hotel": {
+                    "id": 97,
+                    "name": "Four Seasons Hotel",
+                    "address": "57 E 57th St, New York, NY 10022",
+                    "roomType": "Penthouse",
+                    "price": "16816",
+                    "offer": "Breakfast Included",
+                    "discount": 18,
+                    "serviceFee": 418
+                }
+            },
+            "userDetails": {
+                "name": "Isabella Martin",
+                "email": "user2658@outlook.com",
+                "phone": "8172275378"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "16816",
+                "priceAfterDiscount": "16816.0"
+            }
+        }
+    },
+    {
+        "prompt": "I want to book a Economy room at Radisson Blu, situated at 221 N Columbus Dr, Chicago, IL 60601, in Santa Cruz for 10 people from January 28, 2025 to February 04, 2025. You can reach me at 1091028898, and my email is user1080@gmail.com, my name is Isabella Young.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "24867d03-cf0d-4433-8944-1479568c7a6b",
+                "check_in_date": "28-01-2025",
+                "check_out_date": "04-02-2025",
+                "hotel": {
+                    "id": 59,
+                    "name": "Radisson Blu",
+                    "address": "221 N Columbus Dr, Chicago, IL 60601",
+                    "roomType": "Studio",
+                    "price": "19621",
+                    "offer": "Breakfast Included",
+                    "discount": 36,
+                    "serviceFee": 786
+                }
+            },
+            "userDetails": {
+                "name": "Isabella Young",
+                "email": "user1080@gmail.com",
+                "phone": "1091028898"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "19621",
+                "priceAfterDiscount": "19621.0"
+            }
+        }
+    },
+    {
+        "prompt": "I want to book a Standard room at Four Seasons Hotel, situated at 57 E 57th St, New York, NY 10022, in Monterey for 3 people from January 23, 2027 to January 29, 2027. You can reach me at 2206681287, and my email is user5540@outlook.com, my name is Emily Young.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "0fe1b3d6-a469-4de8-a977-53d2087ed62c",
+                "check_in_date": "23-01-2027",
+                "check_out_date": "29-01-2027",
+                "hotel": {
+                    "id": 117,
+                    "name": "Four Seasons Hotel",
+                    "address": "57 E 57th St, New York, NY 10022",
+                    "roomType": "Executive Room",
+                    "price": "13890",
+                    "offer": "Breakfast Included",
+                    "discount": 17,
+                    "serviceFee": 444
+                }
+            },
+            "userDetails": {
+                "name": "Emily Young",
+                "email": "user5540@outlook.com",
+                "phone": "2206681287"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "13890",
+                "priceAfterDiscount": "13890.0"
+            }
+        }
+    },
+    {
+        "prompt": "Can you help me reserve a Standard room at Sheraton Grand, situated at 1230 J St, Sacramento, CA 95814, in Los Angeles, for 7 people from January 06, 2026 to January 11, 2026? My name is John Martin, and my phone is 8756213113, email is user9232@outlook.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "eac10a9c-218c-405a-9b1a-b2929ef7e699",
+                "check_in_date": "06-01-2026",
+                "check_out_date": "11-01-2026",
+                "hotel": {
+                    "id": 175,
+                    "name": "Sheraton Grand",
+                    "address": "1230 J St, Sacramento, CA 95814",
+                    "roomType": "Penthouse",
+                    "price": "19940",
+                    "offer": "Breakfast Included",
+                    "discount": 19,
+                    "serviceFee": 107
+                }
+            },
+            "userDetails": {
+                "name": "John Martin",
+                "email": "user9232@outlook.com",
+                "phone": "8756213113"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "19940",
+                "priceAfterDiscount": "19940.0"
+            }
+        }
+    },
+    {
+        "prompt": "Could you assist me in booking a Luxury room at Kimpton Hotel, situated at 1409 Washington Ave, St. Louis, MO 63103, in Los Angeles for 6 people from January 26, 2026 to January 29, 2026? My name is Amelia Lewis, and you can reach me at 9688687291 or user4555@gmail.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "13eb446d-0ef7-4e2c-8b5d-02ce8624199c",
+                "check_in_date": "26-01-2026",
+                "check_out_date": "29-01-2026",
+                "hotel": {
+                    "id": 90,
+                    "name": "Kimpton Hotel",
+                    "address": "1409 Washington Ave, St. Louis, MO 63103",
+                    "roomType": "Suite",
+                    "price": "5564",
+                    "offer": "Breakfast Included",
+                    "discount": 36,
+                    "serviceFee": 280
+                }
+            },
+            "userDetails": {
+                "name": "Amelia Lewis",
+                "email": "user4555@gmail.com",
+                "phone": "9688687291"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "5564",
+                "priceAfterDiscount": "5564.0"
+            }
+        }
+    },
+    {
+        "prompt": "Help me reserve a Economy room at The Ritz-Carlton, located at 10 Avery St, Boston, MA 02111, in Monterey for 8 guests from January 27, 2020 to January 28, 2020. You can reach me at 8705127837 or user1084@outlook.com, my name is Emma Walker.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "28f910df-b36a-49ba-8ff2-afb30d594e7e",
+                "check_in_date": "27-01-2020",
+                "check_out_date": "28-01-2020",
+                "hotel": {
+                    "id": 124,
+                    "name": "The Ritz-Carlton",
+                    "address": "10 Avery St, Boston, MA 02111",
+                    "roomType": "Deluxe Room",
+                    "price": "14654",
+                    "offer": "Breakfast Included",
+                    "discount": 40,
+                    "serviceFee": 774
+                }
+            },
+            "userDetails": {
+                "name": "Emma Walker",
+                "email": "user1084@outlook.com",
+                "phone": "8705127837"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "14654",
+                "priceAfterDiscount": "14654.0"
+            }
+        }
+    },
+    {
+        "prompt": "Help me secure a Standard room at Kimpton Hotel, located at 1409 Washington Ave, St. Louis, MO 63103, in Santa Cruz for 7 people from January 17, 2024 to January 23, 2024. My name is Emma Walker, and my phone is 3995729911, email is user5178@yahoo.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "5294c633-c3bb-4ef0-9f25-98dbd920f047",
+                "check_in_date": "17-01-2024",
+                "check_out_date": "23-01-2024",
+                "hotel": {
+                    "id": 180,
+                    "name": "Kimpton Hotel",
+                    "address": "1409 Washington Ave, St. Louis, MO 63103",
+                    "roomType": "Studio",
+                    "price": "7523",
+                    "offer": "Breakfast Included",
+                    "discount": 39,
+                    "serviceFee": 192
+                }
+            },
+            "userDetails": {
+                "name": "Emma Walker",
+                "email": "user5178@yahoo.com",
+                "phone": "3995729911"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "7523",
+                "priceAfterDiscount": "7523.0"
+            }
+        }
+    },
+    {
+        "prompt": "Could you reserve a Luxury room at Hyatt Regency, located at 123 Losoya St, San Antonio, TX 78205, in San Francisco, for 9 people from January 19, 2025 to January 24, 2025? My name is Harper Johnson, and my phone number is 8597573599, email: user3815@outlook.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "bf476ac8-a39a-4543-85e9-2b7e165a4631",
+                "check_in_date": "19-01-2025",
+                "check_out_date": "24-01-2025",
+                "hotel": {
+                    "id": 103,
+                    "name": "Hyatt Regency",
+                    "address": "123 Losoya St, San Antonio, TX 78205",
+                    "roomType": "Presidential Suite",
+                    "price": "6703",
+                    "offer": "Breakfast Included",
+                    "discount": 24,
+                    "serviceFee": 663
+                }
+            },
+            "userDetails": {
+                "name": "Harper Johnson",
+                "email": "user3815@outlook.com",
+                "phone": "8597573599"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "6703",
+                "priceAfterDiscount": "6703.0"
+            }
+        }
+    },
+    {
+        "prompt": "Can you help me book a Economy room at Four Seasons Hotel, located at 57 E 57th St, New York, NY 10022, in San Diego for 10 guests from January 06, 2030 to January 11, 2030? My name is Sarah Jackson, you can contact me at 2375663532 or user6602@outlook.com.",
+        "bookingResults": {
+            "bookingDetails": {
+                "booking_id": "79cbd3f6-be70-4a1d-a630-9f682b0df9aa",
+                "check_in_date": "06-01-2030",
+                "check_out_date": "11-01-2030",
+                "hotel": {
+                    "id": 77,
+                    "name": "Four Seasons Hotel",
+                    "address": "57 E 57th St, New York, NY 10022",
+                    "roomType": "Executive Room",
+                    "price": "18903",
+                    "offer": "Breakfast Included",
+                    "discount": 19,
+                    "serviceFee": 145
+                }
+            },
+            "userDetails": {
+                "name": "Sarah Jackson",
+                "email": "user6602@outlook.com",
+                "phone": "2375663532"
+            },
+            "paymentDetails": {
+                "discount": "0",
+                "price": "18903",
+                "priceAfterDiscount": "18903.0"
+            }
+        }
+    }
+]
